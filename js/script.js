@@ -1,4 +1,4 @@
-// Menu
+
 var menu = document.querySelector(".menu-btn");
 var nav = document.querySelector(".nav-links");
 var links = document.querySelectorAll(".nav-links a");
@@ -23,7 +23,7 @@ for (var i = 0; i < links.length; i++) {
 }
 
 
-// FAQ
+
 var faq = document.querySelectorAll(".faq-item");
 var btn = document.querySelectorAll(".faq-item button");
 var sign = document.querySelectorAll(".faq-item span");
@@ -58,7 +58,7 @@ btn[2].onclick = function () {
 };
 
 
-// Number counter
+
 var stats = document.querySelector(".stats");
 var numbers = document.querySelectorAll(".number");
 var started = false;
@@ -81,7 +81,7 @@ function countNumber(num) {
 }
 
 
-// Check scroll
+
 function checkScroll() {
 
     var position = stats.getBoundingClientRect();
