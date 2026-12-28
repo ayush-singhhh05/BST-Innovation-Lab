@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 864 920" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <linearGradient id="navyTop" x1="0" y1=".3" x2="1" y2=".6">
+      <stop stop-color="#abb5d9"/>
+      <stop offset=".65" stop-color="#3e4b9b"/>
+    </linearGradient>
+    <linearGradient id="navyLeft" x1="0" x2="1" y1=".3" y2=".7">
+      <stop stop-color="#b1b9d3"/>
+      <stop offset="1" stop-color="#142456"/>
+    </linearGradient>
+    <linearGradient id="blueLeft" x1="0" y1="0" x2="1" y2=".5">
+      <stop stop-color="#3987ff"/>
+      <stop offset=".3" stop-color="#1371ff"/>
+    </linearGradient>
+  </defs>
+  <!-- Large blue cube behind the other blocks -->
+  <g>
+    <path fill="#608ff4" d="M192 68 396 -50 600 68 396 186Z"/>
+    <path fill="url(#blueLeft)" d="M192 68 396 186 396 421 192 303Z"/>
+    <path fill="#1545c3" d="M396 186 600 68 600 303 396 421Z"/>
+  </g>
+  <!-- Deep navy block -->
+  <g>
+    <path fill="url(#navyTop)" d="M29 319 208 215 388 319 208 423Z"/>
+    <path fill="url(#navyLeft)" d="M29 319 208 423 208 630 29 526Z"/>
+    <path fill="#0c1648" d="M208 423 388 319 388 526 208 630Z"/>
+  </g>
+  <!-- White block -->
+  <g>
+    <path fill="#fefefe" d="M406 319 586 215 765 319 586 423Z"/>
+    <path fill="#dfe7f7" d="M406 319 586 423 586 630 406 526Z"/>
+    <path fill="#bbc9ed" d="M586 423 765 319 765 526 586 630Z"/>
+  </g>
+  <!-- Pale small block -->
+  <g opacity=".86">
+    <path fill="#d9dfed" d="M0 666 114 600 228 666 114 732Z"/>
+    <path fill="#d2daec" d="M0 666 114 732 114 864 0 798Z"/>
+    <path fill="#a8b6d5" d="M114 732 228 666 228 798 114 864Z"/>
+  </g>
+  <!-- Front blue block -->
+  <g>
+    <path fill="#608ff4" d="M218 554 397 451 577 554 397 658Z"/>
+    <path fill="url(#blueLeft)" d="M218 554 397 658 397 864 218 760Z"/>
+    <path fill="#1545c3" d="M397 658 577 554 577 760 397 864Z"/>
+  </g>
+  <!-- Small navy block -->
+  <g>
+    <path fill="#3c4b9e" d="M584 686 698 620 813 686 698 752Z"/>
+    <path fill="#14266f" d="M584 686 698 752 698 883 584 817Z"/>
+    <path fill="#0c1648" d="M698 752 813 686 813 817 698 883Z"/>
+  </g>
+</svg>
