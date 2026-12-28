@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-labelledby="title desc">
+<title id="title">BST Innovation Lab</title><desc id="desc">First-semester web development project with blue geometric cubes</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101a48"/><stop offset=".55" stop-color="#122a69"/><stop offset="1" stop-color="#115ddd"/></linearGradient><linearGradient id="light" x2="1" y2="1"><stop stop-color="#b4d0ff"/><stop offset="1" stop-color="#4689ff"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity=".055"/></pattern></defs>
+<rect width="1200" height="350" rx="22" fill="url(#bg)"/><rect width="1200" height="350" rx="22" fill="url(#grid)"/>
+<path d="M0 320H1200" stroke="#91c0ff" stroke-opacity=".2"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#fff">
+<text x="65" y="66" font-size="16" letter-spacing="3" fill="#a5c9ff">BOSSCODER SCHOOL OF TECHNOLOGY</text>
+<text x="61" y="138" font-size="64" font-weight="700" letter-spacing="-2">Innovation Lab</text>
+<text x="65" y="181" font-size="25" fill="#d6e6ff">Where ideas become products.</text>
+<text x="65" y="238" font-size="17" fill="#a5c9ff">FIRST SEMESTER  /  WEB DEVELOPMENT</text>
+<text x="65" y="282" font-size="18" font-weight="700">AYUSH KUMAR</text>
+<text x="65" y="338" font-size="12" letter-spacing="2" fill="#a5c9ff">HTML  ·  CSS  ·  JAVASCRIPT</text></g>
+<g stroke="#dce9ff" stroke-opacity=".12" stroke-linejoin="round">
+<path d="M911 13l108 62-108 62-108-62z" fill="url(#light)"/><path d="M803 75l108 62v112l-108-62z" fill="#347af5"/><path d="M911 137l108-62v112l-108 62z" fill="#1a43b1"/>
+<path d="M802 123l93 54-93 54-93-54z" fill="#9dbaff"/><path d="M709 177l93 54v92l-93-54z" fill="#4b70d0"/><path d="M802 231l93-54v92l-93 54z" fill="#172d78"/>
+<path d="M1012 123l93 54-93 54-93-54z" fill="#f7faff"/><path d="M919 177l93 54v92l-93-54z" fill="#c5d8fb"/><path d="M1012 231l93-54v92l-93 54z" fill="#8aafea"/>
+<path d="M1131 215l45 26-45 26-45-26z" fill="#5d9cff"/><path d="M1086 241l45 26v44l-45-26z" fill="#2c73ee"/><path d="M1131 267l45-26v44l-45 26z" fill="#173f9d"/>
+</g>
+</svg>
