@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="assets/readme-banner.svg" alt="BST Innovation Lab" width="100%">
-</div>
-
 # BST Innovation Lab
 
 A web development project for my first semester, based on the BST Innovation Lab Figma design.
