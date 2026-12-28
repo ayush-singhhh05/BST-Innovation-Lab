@@ -34,7 +34,7 @@ Download the project, open the folder in VS Code and run `index.html` using Live
 
 ## Notes
 
-The website is a front-end project based on the provided design. The SVG illustrations and temporary logo are replacement assets, not official Figma exports. The join and contact links are navigation links; there is no backend. The bundled font license is [here](assets/fonts/OFL.txt).
+The website is a front-end project based on the provided design. The SVG illustrations and temporary logo are replacement assets, not official Figma exports. The join and contact links are navigation links; there is no backend. The website uses system fonts.
 
 ---
 
