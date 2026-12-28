@@ -1,4 +1,3 @@
-
 @font-face {
     font-family: Manrope;
     src: url("../assets/fonts/Manrope-Regular.ttf") format("truetype");
@@ -6,6 +5,7 @@
     font-display: swap;
 }
 
+/* Fonts */
 @font-face {
     font-family: Manrope;
     src: url("../assets/fonts/Manrope-Bold.ttf") format("truetype");
@@ -13,6 +13,7 @@
     font-display: swap;
 }
 
+/* Basic styles */
 * {
     box-sizing: border-box;
 }
@@ -68,8 +69,7 @@ h3 {
     letter-spacing: -0.3px;
 }
 
-
-
+/* Page layout */
 .hero, main, footer {
     max-width: 1440px;
     margin: 0 auto 32px;
@@ -83,8 +83,7 @@ h3 {
     background: linear-gradient(110deg, #f4f6fc 25%, #f0f4fc 55%, #dce8fa);
 }
 
-
-
+/* Navigation */
 nav {
     display: flex;
     align-items: center;
@@ -149,9 +148,7 @@ nav {
     display: none;
 }
 
-
-
-
+/* Hero */
 .hero-content {
     position: relative;
     z-index: 1;
@@ -177,9 +174,7 @@ nav {
     margin: 26px 0;
 }
 
-
-
-
+/* Buttons */
 .buttons {
     display: flex;
     gap: 12px;
@@ -232,9 +227,7 @@ nav {
     background: #0d56d4;
 }
 
-
-
-
+/* Lab news */
 .news {
     display: block;
     margin-top: 72px;
@@ -260,9 +253,7 @@ nav {
     color: #13246b;
 }
 
-
-
-
+/* Hero image */
 .hero-art {
     position: absolute;
     width: 64%;
@@ -273,9 +264,7 @@ nav {
     pointer-events: none;
 }
 
-
-
-
+/* Main content */
 main {
     background: white;
 }
@@ -295,9 +284,7 @@ section:last-child {
     margin-bottom: 0;
 }
 
-
-
-
+/* Lab activities */
 .activities {
     display: grid;
     grid-template-columns: 1.45fr 1fr;
@@ -362,8 +349,7 @@ section:last-child {
     color: #dbe7ff;
 }
 
-
-
+/* Number counter */
 .stats {
     position: relative;
     min-height: 430px;
@@ -406,9 +392,7 @@ section:last-child {
     margin: 0;
 }
 
-
-
-
+/* Student projects */
 .cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -449,8 +433,7 @@ section:last-child {
     margin-top: 5px;
 }
 
-
-
+/* Joining steps */
 .step-card {
     padding: 26px;
     border: 1px solid #202643;
@@ -467,8 +450,7 @@ section:last-child {
     margin-bottom: 22px;
 }
 
-
-
+/* Join banner */
 .join-banner {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -509,9 +491,7 @@ section:last-child {
     color: #141b58;
 }
 
-
-
-
+/* Club table */
 .table-wrap {
     overflow: auto;
 }
@@ -537,8 +517,7 @@ td {
     color: #70758b;
 }
 
-
-
+/* FAQ */
 #faq {
     margin-top: 0;
 }
@@ -617,9 +596,7 @@ td {
     margin: 0 12px 33px 0;
 }
 
-
-
-
+/* Footer */
 footer {
     background: #0c0d14;
     color: white;
@@ -681,9 +658,7 @@ a:focus-visible, button:focus-visible {
     outline-offset: 4px;
 }
 
-
-
-
+/* Desktop layout */
 @media (min-width: 1001px) {
 
     .hero {
@@ -753,9 +728,7 @@ a:focus-visible, button:focus-visible {
 
 }
 
-
-
-
+/* Tablet layout */
 @media (max-width: 1000px) {
 
     body {
@@ -840,6 +813,7 @@ a:focus-visible, button:focus-visible {
 
 }
 
+/* Tablet hero */
 @media (min-width: 701px) and (max-width: 1000px) {
 
     .hero .hero-content {
@@ -871,8 +845,7 @@ a:focus-visible, button:focus-visible {
 
 }
 
-
-
+/* Mobile layout */
 @media (max-width: 700px) {
 
     body {
@@ -1000,9 +973,7 @@ a:focus-visible, button:focus-visible {
 
 }
 
-
-
-
+/* Small phones */
 @media (max-width: 600px) {
 
     nav {
@@ -1050,6 +1021,7 @@ a:focus-visible, button:focus-visible {
 
 }
 
+/* Narrow phones */
 @media (max-width: 360px) {
 
     .brand {
@@ -1077,9 +1049,7 @@ a:focus-visible, button:focus-visible {
 
 }
 
-
-
-
+/* Reduced motion */
 @media (prefers-reduced-motion: reduce) {
 
     html {
