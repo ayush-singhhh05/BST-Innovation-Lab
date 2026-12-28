@@ -1,15 +1,80 @@
+<div align="center">
+
+<img src="assets/hero-cubes.svg" alt="Blue, navy and white isometric cube artwork" width="240">
+
 # BST Innovation Lab
 
-## Run locally
-Extract the ZIP, open the `bst-innovation-lab` folder in VS Code, and open `index.html` with Live Server. You can also double-click index.html in Finder. No npm install, API key, or internet connection is required.
+**Where ideas become products at BST.**
 
-## Files
-- index.html — page content and navigation
-- css/style.css — page styles, including desktop and mobile layouts
-- js/script.js — mobile menu, FAQ accordion and animated statistics
-- assets/ — original replacement SVG illustrations, temporary brand marks, and Manrope fonts (SIL Open Font License; see assets/fonts/OFL.txt)
+A responsive student innovation lab website built with HTML, CSS and JavaScript.
+
+[Explore the code](#project-structure) · [Run locally](#run-locally) · [Design notes](#design-notes)
+
+</div>
+
+---
+
+## About the project
+
+BST Innovation Lab brings student-led clubs, hands-on learning and project building together. This website introduces the lab, showcases student projects and explains how students can get involved.
+
+## What's inside
+
+| Section | Features |
+| --- | --- |
+| Home | Isometric cube artwork, navigation and quick links |
+| Activities | Hackathons, robotics and open-source projects |
+| Student projects | Project cards and club details |
+| Join the lab | A simple three-step joining guide |
+| FAQ | Interactive questions and answers |
+| Responsive layout | Desktop, tablet and mobile styles |
+
+## Built with
+
+| HTML | CSS | JavaScript |
+| :---: | :---: | :---: |
+| Page structure | Layout and responsive styling | Menu, FAQ and number counter |
+
+No frameworks, npm packages or API keys are required.
+
+## Project structure
+
+```text
+BST-Innovation-Lab/
+├── assets/
+│   ├── fonts/
+│   ├── hero-cubes.svg
+│   └── other illustrations
+├── css/
+│   └── style.css
+├── js/
+│   └── script.js
+├── index.html
+└── README.md
+```
+
+## Run locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/ayush-singhhh05/BST-Innovation-Lab.git
+cd BST-Innovation-Lab
+```
+
+Open the folder in VS Code and launch `index.html` using Live Server. Alternatively, open `index.html` directly in your browser.
 
 ## Design notes
-The FAQ/footer were revised from the supplied screenshots. The actual Figma artwork, exact font files and official logo were not included in the original ZIP. The SVGs and temporary brand mark are local replacements, not exported Figma assets. Replace them with official assets if exact fidelity is required. The original FAQ answers (except the visible first answer), project content and JavaScript interactions are retained. Contact points to FAQ as in the original; no contact form or external service was added.
 
-Hero revision: a dedicated six-cube SVG is used in the opening section. The rest of the artwork, FAQ, footer and JavaScript remain unchanged. The school mark is still a temporary replacement, not the official logo.
+The layout is based on the supplied BST Innovation Lab design reference. The isometric illustrations and temporary brand marks are replacement assets, not official Figma exports. The Manrope font is bundled locally under the [SIL Open Font License](assets/fonts/OFL.txt).
+
+This is a front-end project; it does not collect registrations or submit contact requests.
+
+---
+
+<div align="center">
+
+**Ayush Kumar**  
+[GitHub profile](https://github.com/ayush-singhhh05)
+
+</div>
